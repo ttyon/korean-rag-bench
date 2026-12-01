@@ -1,0 +1,35 @@
+[project]
+name = "korean-rag-bench"
+version = "0.1.0"
+description = "Multimodal Korean RAG benchmark on allganize RAG-Evaluation-Dataset-KO"
+readme = "README.md"
+authors = [
+    { name = "ttyon", email = "tjrdl6503@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.15.0",
+    "beautifulsoup4>=4.15.0",
+    "kiwipiepy>=0.25.1",
+    "numpy>=2.5.5",
+    "openai>=3.61.0",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "tqdm>=4.70.1",
+    "transformers>=5.24.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "krb"
