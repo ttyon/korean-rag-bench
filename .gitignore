@@ -1,0 +1,22 @@
+# Python / uv
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# Source PDFs and everything derived from them (third-party documents: not redistributed)
+data/pdf/
+data/manual/
+data/pages/
+data/parsed/
+data/chunks/
+data/index/
+
+logs/
+.env
+
+# local working notes (not published)
+docs/
