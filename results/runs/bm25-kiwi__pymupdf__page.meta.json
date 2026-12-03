@@ -1,0 +1,7 @@
+{
+  "retriever": "bm25",
+  "tokenizer": "kiwi",
+  "chunks": "pymupdf__page",
+  "modality": "text",
+  "seconds": 1.2
+}
