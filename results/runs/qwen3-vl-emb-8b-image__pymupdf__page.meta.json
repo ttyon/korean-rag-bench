@@ -1,0 +1,7 @@
+{
+  "retriever": "dense",
+  "model": "Qwen/Qwen3-VL-Embedding-8B",
+  "chunks": "pymupdf__page",
+  "modality": "image",
+  "seconds": 1428.9
+}
