@@ -1,0 +1,13 @@
+{
+  "retriever": "fusion",
+  "method": "rrf",
+  "runs": [
+    "bm25-kiwi__pymupdf__page",
+    "qwen3-vl-emb-8b-text+image__pymupdf__page"
+  ],
+  "weights": [
+    1.0,
+    1.0
+  ],
+  "modality": "fusion"
+}
