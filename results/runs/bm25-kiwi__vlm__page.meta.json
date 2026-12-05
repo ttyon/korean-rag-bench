@@ -1,0 +1,7 @@
+{
+  "retriever": "bm25",
+  "tokenizer": "kiwi",
+  "chunks": "vlm__page",
+  "modality": "text",
+  "seconds": 1.1
+}

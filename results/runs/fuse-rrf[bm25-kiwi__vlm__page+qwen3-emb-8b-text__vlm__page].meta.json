@@ -1,0 +1,13 @@
+{
+  "retriever": "fusion",
+  "method": "rrf",
+  "runs": [
+    "bm25-kiwi__vlm__page",
+    "qwen3-emb-8b-text__vlm__page"
+  ],
+  "weights": [
+    1.0,
+    1.0
+  ],
+  "modality": "fusion"
+}
