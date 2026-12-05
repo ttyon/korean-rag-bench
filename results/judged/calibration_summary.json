@@ -1,0 +1,11 @@
+{
+  "n": 400,
+  "agreement": 0.9,
+  "kappa": 0.8,
+  "tp": 166,
+  "fn": 34,
+  "fp": 6,
+  "tn": 194,
+  "judge_model": "claude-opus-5-5",
+  "effort": "low"
+}
